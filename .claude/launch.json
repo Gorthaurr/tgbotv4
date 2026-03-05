@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tgbot",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["run_bot.py"],
+      "port": 8080
+    }
+  ]
+}

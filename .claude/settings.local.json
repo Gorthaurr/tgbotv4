@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "WebFetch(domain:browser-use.com)",
+      "Bash(pip install aiosqlite \"apscheduler>=3.10,<4.0\" --quiet)",
+      "Bash(python -c \":*)",
+      "Bash(timeout 10 python run_bot.py)",
+      "Bash(pip show aiohttp-socks)",
+      "Bash(pip install aiohttp-socks)",
+      "Bash(timeout 15 python run_bot.py)",
+      "Bash(pip show aiohttp aiogram)",
+      "Bash(pip install winloop)",
+      "Bash(python -c \"import aiogram; import pathlib; print\\(pathlib.Path\\(aiogram.__file__\\).parent\\)\")",
+      "Bash(timeout 20 python run_bot.py)",
+      "Bash(python3 -c \"import urllib.request; print\\(''urllib available''\\); import json; print\\(''json available''\\)\")",
+      "Bash(python3:*)",
+      "Bash(python -c \"from tgbot.reporting import parse_report_filter_smart, PropertyFilter, ReportFilter; print\\(''reporting OK''\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0,''src''\\); from tgbot.reporting import parse_report_filter_smart, PropertyFilter, ReportFilter; print\\(''reporting OK''\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0,''src''\\); from tgbot.llm_client import DualLLMClient; print\\(''llm_client OK''\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0,''src''\\); from tgbot.bot import main; print\\(''bot OK''\\)\")",
+      "Bash(.venv/Scripts/python -c \":*)",
+      "Bash(python -c \"import httpx; print\\(''httpx OK''\\)\")",
+      "Bash(pip install httpx)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(where python)",
+      "Bash(\"C:\\\\Users\\\\anton\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe\" -c \":*)",
+      "Bash(\"C:\\\\Users\\\\anton\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe\" -c \"import aiogram; print\\(''aiogram'', aiogram.__version__\\)\")",
+      "Bash(C:UsersantonAppDataLocalProgramsPythonPython314python.exe -c \"import httpx; import bs4; print\\(''httpx:'', httpx.__version__\\); print\\(''bs4:'', bs4.__version__\\)\")",
+      "Bash(\"C:/Users/anton/AppData/Local/Programs/Python/Python314/python.exe\" -c \"import httpx; import bs4; print\\(''httpx:'', httpx.__version__\\); print\\(''bs4:'', bs4.__version__\\)\")",
+      "Bash(\"C:/Users/anton/AppData/Local/Programs/Python/Python314/python.exe\" \"C:/Users/anton/Desktop/tgbotv4/fetch_filters.py\")",
+      "Bash(\"C:/Users/anton/AppData/Local/Programs/Python/Python314/python.exe\" \"C:/Users/anton/Desktop/tgbotv4/fetch_filters2.py\")"
+    ]
+  }
+}
